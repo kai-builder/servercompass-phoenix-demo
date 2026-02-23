@@ -1,0 +1,29 @@
+# Dependencies
+/deps
+
+# Build artifacts
+/_build
+/priv/static/
+
+# Elixir LS
+/.elixir_ls
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Crash dumps
+erl_crash.dump
+
+# Test coverage
+/cover
+
+# Docs
+/doc
