@@ -16,10 +16,10 @@ ENV MIX_ENV=prod
 # Install hex and rebar once - cached unless Elixir version changes
 RUN mix local.hex --force && mix local.rebar --force
 
-# Copy manifests first for dependency caching
-COPY mix.exs mix.lock ./
+# Copy manifest first for dependency caching
+COPY mix.exs ./
 
-# Fetch and compile dependencies - cached unless mix.exs/mix.lock change
+# Fetch and compile dependencies - cached unless mix.exs changes
 RUN mix deps.get --only prod
 RUN mix deps.compile
 
