@@ -33,9 +33,9 @@ COPY lib ./lib
 RUN mix release
 
 # ── Stage 2: runtime ──────────────────────────────────────────────────────────
-FROM alpine:3.21 AS runtime
+FROM alpine:3.22 AS runtime
 
-RUN apk add --no-cache libstdc++ openssl ncurses-libs
+RUN apk add --no-cache libstdc++ openssl ncurses-libs libgcc wget
 
 WORKDIR /app
 
